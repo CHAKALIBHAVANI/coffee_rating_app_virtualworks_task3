@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #8e5a3c, #d7a86e);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 450px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5a2d0c;
+}
+
+.coffee-card {
+    background: #f7eadc;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.coffee-card h2 {
+    margin: 5px 0;
+    color: #4b2e1f;
+}
+
+.coffee-card p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button {
+    background: #6f3e1d;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4b2e1f;
+}
